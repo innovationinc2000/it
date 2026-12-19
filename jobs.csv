@@ -271,3 +271,37 @@ DACHSER & FERCAM Italia è il tuo partner ideale per la gestione della supply ch
 Phone: 03222820213",https://it.linkedin.com/jobs/view/sales-executive-at-dachser-fercam-italia-4500976808,2027-03-19,"46.000,00 €
  -
  65.700,00 €"
+Lead Data Engineer,Full-time,,,Milano,Information Technology,2026-09-01,2027-03-19,"Motor K sits at the intersection of deep vertical complexity - automotive Saa S, 10, 000+ dealerships, enterprise-grade requirements - and a company that has gone all-in on AI as its primary engine of scale. We believe vertical Saa S captures the most value from AI, and none of that value is reachable unless the data underneath it is modeled, governed and engineered right. The Lead Data Engineer owns the architecture, engineering practice and delivery of Motor K's data platform. This is a hands-on, build-and-lead role: you will design and build the data models, pipelines and warehouse architecture yourself, while setting technical direction and raising the bar for a small team of two data engineers. You inherit a real platform and a real team, and you are expected to raise the ceiling on both. Requirements.
+• Deep, hands-on expertise in data modeling and data architecture.
+• Strong production experience with a cloud data warehouse: Big Query, Redshift, Snowflake or equivalent.
+• Top-tier, hands-on experience with dbt, Airflow and Airbyte in real production environments.
+• Strong Python skills applied to data engineering pipelines and tooling.
+• Familiarity with modern data engineering concepts, with a genuine interest in where the field - including agentic AI - is heading.
+• Kafka or other streaming technologies is a strong plus.
+• Proven ability to technically lead engineers - through mentorship, code review and architectural decision-making - while remaining hands-on.
+• Clear communicator able to work with both technical and non-technical stakeholders.
+• Bias to action - moves fast on incomplete information, ships and iterates rather than waiting for the perfect plan. What you do:
+• Own end-to-end data modeling architecture across the platform, balancing scalability, performance and maintainability.
+• Define and evolve the target architecture for data infrastructure - warehouse, transformation and orchestration layers - and the roadmap to get there.
+• Bring modern data engineering practices and patterns into how Motor K designs, builds and governs its data estate.
+• Manage and optimize the cloud data warehouse (Big Query, Redshift, Snowflake or equivalent), owning performance, cost and reliability.
+• Design and build production-grade pipelines using dbt, Airflow and Airbyte, with TOP-tier hands-on ownership of these tools.
+• Write production Python for pipeline development, tooling and automation.
+• Architect infrastructure that supports both batch and, increasingly, streaming use cases (Kafka or equivalent stream technologies a plus).
+• Bring agentic AI concepts into how the data platform is architected and operationalized - from pipeline automation to data-driven agent use cases.
+• Evaluate where AI-assisted tooling can remove manual, repetitive work from the data engineering lifecycle.
+• Lead, mentor and set technical direction for a team of 2 data engineers - hands-on code review, pairing and architectural guidance.
+• Raise the bar on engineering standards: data quality, testing, documentation and delivery predictability.
+• Partner cross-functionally with product, engineering and business stakeholders to translate requirements into robust data solutions. Benefits Salary from €80, 000/year with the final offer adjusted based on experience and skill set Meal vouchers 26 days holiday + national holidays 30 days a year to work from wherever you want A flexible hybrid setup Genuine room to grow - nationally and internationally. We move fast, and so do careers here Motor K is an Equal Opportunity Employer and Prohibits Discrimination and Harassment of Any kind. Our company is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. All employment decisions at Motor K are based on business needs, job requirements, and individual qualifications, without regard to race, colour, religion or belief, age, family or parental status, or any other status protected by the laws or regulations in the locations where we operate.",https://www.motork.ai/careers,https://it.linkedin.com/company/motorkofficial,MotorK,https://media.licdn.com/dms/image/v2/C4D0BAQEyo_KZ7xiCAw/company-logo_200_200/company-logo_200_200/0/1630539193102/motorkofficial_logo?e=2147483647&v=beta&t=vdEDi3jF6Gb93Gz8QbjXP1EaKHNqx2nQhmiFq581gTo,,,,https://www.motork.ai/,,"MotorK is Europe’s leading AI-first SaaS platform for automotive retail, empowering dealers and OEMs to attract, convert, and retain customers with AI-powered digital solutions.
+
+Founded in 2010, MotorK combines deep automotive industry expertise with cutting-edge technology. The SparK Platform connects marketing, sales, data, and operations in a unified ecosystem, driving measurable business growth for 6,000+ dealer groups and dozens of OEMs across 8 countries.
+
+Backed by top investors and listed on Euronext Amsterdam, MotorK invests around one third of its annual revenue in continuous innovation, powered by one of Europe's largest tech-automotive R&D teams.
+
+Our mission is to enable every automotive business to lead the way in the AI era, unlocking real benefits through smarter workflows, faster results, and stronger customer relationships.
+
+MotorK is proud to be recognized among Europe’s fastest growing tech companies: Euronext TechShare, Tech Tour 50, Fast 500 EMEA, FT 1000.
+
+Learn more at www.motork.ai",https://it.linkedin.com/jobs/view/lead-data-engineer-at-motork-4502148344,2027-03-19,"73.533,00 €
+ -
+ 83.828,00 €"
